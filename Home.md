@@ -13,3 +13,10 @@ GOOGLE:
 
 Auth providers:
 - https://bitwarden.com/help/vault-management-api/
+
+IOS SETUP:
+https://apps.apple.com/br/app/chatgpt/id6448311069
+https://support.apple.com/en-gb/HT209055
+
+ANDROID SETUP:
+https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=en&gl=US&pli=1
